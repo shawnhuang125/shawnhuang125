@@ -1,5 +1,3 @@
-# Hi, I'm Shawn Huang 👋
-
 **Data Engineer | Network Systems Developer | Full-Stack Engineer**
 
 專注於 **Linux 低階網路系統開發** 與 **資料工程 / 混合檢索 (Hybrid Search & RAG) 架構設計**。具備獨立研發 DHCP 伺服器模組、非同步高效微服務管線建置，以及機房伺服器叢集運維經驗。
