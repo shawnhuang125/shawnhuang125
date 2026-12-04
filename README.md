@@ -41,20 +41,6 @@
 #### 🔹 CTF 平台運維人員 ｜ 資通安全實務人才培育計畫 `2024.02 - 2025.02`
 - 維運機房 XCP-ng 虛擬化叢集與網路基礎設施，運用 Docker 快速封裝部署資安競賽靶機環境。
 
----
-
-### 🚀 Featured Projects
-
-| 專案名稱 | 技術棧 | 描述 | 相關連結 |
-| :--- | :--- | :--- | :--- |
-| **HROUTE** | `C` `Linux` `Networking` | 獨立開發的輕量化 Linux 路由框架，實作 DHCP 核心引擎與 NAT 轉發機制。 | [Code](https://github.com/shawnhuang125/router) · [Demo](https://www.youtube.com/watch?v=f66AXxM5Rpo) |
-| **Search API for AI RAG** | `Python` `FastAPI` `Qdrant` | 混合檢索微服務，整合 RDBMS 結構化剛性篩選與向量語意召回，並採幾何重排演算法。 | [Code](https://github.com/shawnhuang125/Search_API) · [Demo](https://youtu.be/QhcSO8ZEuds) |
-| **Custom DBMS Console** | `FastAPI` `AJAX` `MySQL` | 整合式管理後台，支援 MySQL 與 Qdrant 雙庫同步維運、GIS 地圖視覺化與批次標記。 | [Code](https://github.com/shawnhuang125/map-api-application) · [Demo](https://youtu.be/W34ugY3443A) |
-| **Business_API** | `FastAPI` `SQLAlchemy` | 專為減少 RAG Token 消耗與優化商業查詢打造的後端微服務。 | [Code](https://github.com/shawnhuang125/business_api) |
-| **Google Map ETL** | `Python` `Google APIs` | 自動化資料採集與清洗管線，負責非結構化餐飲評論與屬性結構化入庫。 | [Code](https://github.com/shawnhuang125/Graduation-Project) |
-| **Review Labeling Tool** | `Python` `tkinter` | 具備人機協同 (Human-in-the-loop) 機制的桌面標記輔助 GUI，支援批量語意錄入。 | [Code](https://github.com/shawnhuang125/Data_Labeling_Assistant) |
-| **IoT Door Monitor** | `C` `ESP32` `Flask` | 基於 ESP32 的門磁感測物聯網監控系統，整合 Telegram Bot 即時告警。 | [Code](https://github.com/shawnhuang125/Magnetic_Door_Monitoring_System) |
-| **Media Downloader** | `Python` `FFmpeg` `yt-dlp` | 跨平台多媒體影音轉換與批次下載桌面 GUI 工具。 | [Code](https://github.com/shawnhuang125/x.com_converter) |
 
 ---
 
